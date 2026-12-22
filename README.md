@@ -18,10 +18,6 @@ FastAPI
 PostgreSQL
 ```
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sr1k7nth&show_icons=true&count_private=true&theme=dark" alt="profile stats">
-</p>
-
 Interests
 - Photography
 
